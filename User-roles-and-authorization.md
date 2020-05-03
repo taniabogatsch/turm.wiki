@@ -18,10 +18,10 @@ Page can be accessed by: admins, creators, editors, instructors. Accounts must b
 - _Expired courses_: admin, creator/editor/instructor of the course
 
 **Course draft:**
-- **Edit**: admin, creator/editor of the course
-- **Validate**: admin, creator/editor of the course
-- **Activate**: admin, creator of the course
-- **Delete**: admin, creator of the course
+- _Edit_: admin, creator/editor of the course
+- _Validate_: admin, creator/editor of the course
+- _Activate_: admin, creator of the course
+- _Delete_: admin, creator of the course
 
 **Active courses:**
 
