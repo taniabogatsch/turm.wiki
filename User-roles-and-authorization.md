@@ -11,11 +11,16 @@ The following applies to all logged in users:
 Page can be accessed by: admins, creators, editors, instructors. Accounts must be activated.
 
 **Left navigation:**
-- _New Course_: admin, creator
-- _Open Course_: admin, creator/editor of the course
-- _Drafts_: admin, creator/editor of the course
-- _Active courses_: admin, creator/editor/instructor of the course
-- _Expired courses_: admin, creator/editor/instructor of the course
+- _New Course_: Creation of new courses.
+   - admin, creator
+- _Open Course_: Open course drafts or active courses.
+   - admin, creator/editor of the course
+- _Drafts_: Non-active courses.
+   - admin, creator/editor of the course
+- _Active courses_: Courses visible to other users of the system.
+   - admin, creator/editor/instructor of the course
+- _Expired courses_: Courses that were visible once but are not yet deleted.
+   - admin, creator/editor/instructor of the course
 
 **Course draft:**
 - _Edit_: admin, creator/editor of the course
@@ -23,6 +28,21 @@ Page can be accessed by: admins, creators, editors, instructors. Accounts must b
 - _Activate_: admin, creator of the course
 - _Delete_: admin, creator of the course
 
-**Active courses:**
+**Active course:**
+- _Edit_: admin, creator/editor of the course
+- _Expire_: admin, creator of the course
 
-**Expired courses:**
+**Draft list:**
+- _Edit_: admin, creator/editor of the course
+- _Download_: admin, creator/editor of the course
+- _Duplicate_: admin, creator of the course
+
+**Active courses list:**
+- _GoTo_: admin, creator/editor/instructor of the course
+- _Edit_: admin, creator/editor of the course
+- _Download_: admin, creator/editor of the course
+- _Participants_: admin, creator/editor/instructor of the course
+
+**Expired courses list:**
+- _Participants_: admin, creator/editor/instructor of the course
+- _Delete_: admin, creator of the course
