@@ -13,8 +13,6 @@ Page can be accessed by: admins, creators, editors, instructors. Accounts must b
 **Left navigation:**
 - _New Course_: Creation of new courses.
    - admin, creator
-- _Open Course_: Open course drafts or active courses.
-   - admin, creator/editor of the course
 - _Drafts_: Non-active courses.
    - admin, creator/editor of the course
 - _Active courses_: Courses visible to other users of the system.
