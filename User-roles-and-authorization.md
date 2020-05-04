@@ -36,6 +36,7 @@ Page can be accessed by: admins, creators, editors, instructors. Accounts must b
 - _Edit_: admin, creator/editor of the course
 - _Download_: admin, creator/editor of the course
 - _Duplicate_: admin, creator of the course
+- _Delete_: admin, creator of the course
 
 **Active courses list:**
 - _GoTo_: admin, creator/editor/instructor of the course
